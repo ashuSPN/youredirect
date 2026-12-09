@@ -1,0 +1,2 @@
+# youredirect
+Automatic redirection
